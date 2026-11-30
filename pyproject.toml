@@ -39,16 +39,16 @@ download = "https://pypi.org/project/audio-metatag"
 
 [dependency-groups]
 dev = [
-    "tox",
+    "tox==4.67.17",
 ]
 lint = [
-    "ruff",
+    "ruff==0.17.6",
 ]
 test = [
-    "pytest",
+    "pytest==9.2.0",
 ]
 validate = [
-    "validate-pyproject[all]",
+    "validate-pyproject[all]==0.27",
 ]
 
 [tool.setuptools]
